@@ -191,7 +191,7 @@ class Yolo:
 
     model = None
     lock = threading.Lock()
-    weights = "yolo11n.pt"
+    weights = "tools.pt"
     conf = 0.35
     imgsz = 480
 

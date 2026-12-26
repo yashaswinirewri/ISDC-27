@@ -11,7 +11,7 @@ import cv2
 
 GS_URL = os.environ.get("TEAMMARS_GS_URL", "http://127.0.0.1:8080").rstrip("/") + "/api/mark"
 FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "detections")
-WANTED = ("person", "car", "backpack")  # YOLO class names to log
+WANTED = ("person", "hammer", "screwdriver", "wrench", "pliers", "trident")  # YOLO class names to log
 FRAMES = 3  # detector results in a row before an object counts
 COOLDOWN = 15.0  # seconds before the same object is logged again on the same feed
 
